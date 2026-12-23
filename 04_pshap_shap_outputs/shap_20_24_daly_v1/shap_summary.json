@@ -1,0 +1,23 @@
+{
+  "age_key": "20_24",
+  "outcome_key": "daly",
+  "model_tag": "v1",
+  "n_background": 64,
+  "n_explained": 80,
+  "algorithm": "permutation",
+  "max_evals": 200,
+  "top_feature": "bmi_val",
+  "feature_importance_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\feature_importance.csv",
+  "feature_summary_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\feature_summary.csv",
+  "control_importance_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\control_importance.csv",
+  "control_summary_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\control_summary.csv",
+  "group_importance_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\group_importance.csv",
+  "hierarchy_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\hierarchical_decomposition.csv",
+  "importance_dashboard_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\importance_dashboard.png",
+  "sample_shap_matrix_path": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1\\sample_shap_values.csv",
+  "figure_dir": "D:\\Desktop\\GBD\\outputs\\shap_20_24_daly_v1",
+  "model_path": "D:\\Desktop\\GBD\\work\\models\\best_20_24_daly_v1_model.pt",
+  "manifest_path": "D:\\Desktop\\GBD\\work\\models\\shap_manifest_20_24_daly_v1.json",
+  "architecture_version": "group_attention_v1",
+  "meta_rows": 6936
+}

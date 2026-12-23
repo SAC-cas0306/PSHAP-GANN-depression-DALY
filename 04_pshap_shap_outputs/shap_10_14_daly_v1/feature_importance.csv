@@ -1,0 +1,8 @@
+﻿feature,mean_abs_shap
+bmi_val,0.007091665836051105
+bullying_val,0.01217433554586023
+pm25_val,0.009575434373691674
+sdi,0.010996080772019919
+education_public_expenditure_gdp_percent,0.004782219310291112
+internet_users_percent_of_population,0.0183027938567102
+youth_unemployment_rate,0.005633766190148888
