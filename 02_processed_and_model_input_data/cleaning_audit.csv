@@ -1,0 +1,11 @@
+﻿kind,file,rows,cols,output
+outcome_clean,depression.csv,62424,14,work\processed\depression_clean.csv
+exposure_clean,bmi.csv,20808,6,work\processed\bmi_clean.csv
+exposure_clean,bullying.csv,20808,6,work\processed\bullying_clean.csv
+exposure_clean,csa.csv,13872,6,work\processed\csa_clean.csv
+exposure_clean,ipv.csv,13872,6,work\processed\ipv_clean.csv
+exposure_clean,pm25.csv,20808,6,work\processed\pm25_clean.csv
+sdi_clean,sdi.csv,34204,3,work\processed\sdi_clean.csv
+wb_long,education.csv,8942,4,work\processed\education_long.csv
+wb_long,internet.csv,8942,4,work\processed\internet_long.csv
+wb_long,unemployment.csv,8942,4,work\processed\unemployment_long.csv

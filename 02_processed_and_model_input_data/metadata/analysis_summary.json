@@ -1,0 +1,192 @@
+{
+  "age_specs": {
+    "10_14": {
+      "age_id": 7,
+      "age_name": "10-14岁"
+    },
+    "15_19": {
+      "age_id": 8,
+      "age_name": "15-19岁"
+    },
+    "20_24": {
+      "age_id": 9,
+      "age_name": "20-24岁"
+    }
+  },
+  "outcome_specs": {
+    "daly": {
+      "measure_id": 2,
+      "measure_name": "伤残调整生命年"
+    },
+    "prevalence": {
+      "measure_id": 5,
+      "measure_name": "患病率"
+    },
+    "incidence": {
+      "measure_id": 6,
+      "measure_name": "发病率"
+    }
+  },
+  "analysis_tables": {
+    "10_14": {
+      "daly": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_10_14_daly.csv",
+        "missing_rate_top10": {
+          "ipv_val": 1.0,
+          "csa_val": 1.0,
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      },
+      "prevalence": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_10_14_prevalence.csv",
+        "missing_rate_top10": {
+          "ipv_val": 1.0,
+          "csa_val": 1.0,
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      },
+      "incidence": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_10_14_incidence.csv",
+        "missing_rate_top10": {
+          "ipv_val": 1.0,
+          "csa_val": 1.0,
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      }
+    },
+    "15_19": {
+      "daly": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_15_19_daly.csv",
+        "missing_rate_top10": {
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "ipv_val": 0.0,
+          "csa_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      },
+      "prevalence": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_15_19_prevalence.csv",
+        "missing_rate_top10": {
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "ipv_val": 0.0,
+          "csa_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      },
+      "incidence": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_15_19_incidence.csv",
+        "missing_rate_top10": {
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "ipv_val": 0.0,
+          "csa_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      }
+    },
+    "20_24": {
+      "daly": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_20_24_daly.csv",
+        "missing_rate_top10": {
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "ipv_val": 0.0,
+          "csa_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      },
+      "prevalence": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_20_24_prevalence.csv",
+        "missing_rate_top10": {
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "ipv_val": 0.0,
+          "csa_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      },
+      "incidence": {
+        "rows": 6936,
+        "cols": 17,
+        "path": "D:\\Desktop\\GBD\\work\\processed\\analysis_20_24_incidence.csv",
+        "missing_rate_top10": {
+          "youth_unemployment_rate": 0.6179,
+          "education_public_expenditure_gdp_percent": 0.5136,
+          "internet_users_percent_of_population": 0.2863,
+          "bullying_val": 0.0,
+          "sdi": 0.0,
+          "pm25_val": 0.0,
+          "ipv_val": 0.0,
+          "csa_val": 0.0,
+          "location_id": 0.0,
+          "location_name": 0.0
+        }
+      }
+    }
+  },
+  "cleaning_audit_path": "D:\\Desktop\\GBD\\work\\processed\\cleaning_audit.csv"
+}

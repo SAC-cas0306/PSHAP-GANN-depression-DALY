@@ -1,0 +1,42 @@
+{
+  "group_names": {
+    "individual_behavior": [
+      "bmi_val",
+      "bullying_val"
+    ],
+    "violence": [
+      "csa_val",
+      "ipv_val"
+    ],
+    "environment": [
+      "pm25_val"
+    ],
+    "socioeconomic": [
+      "sdi",
+      "education_public_expenditure_gdp_percent",
+      "internet_users_percent_of_population",
+      "youth_unemployment_rate"
+    ]
+  },
+  "feature_columns": [
+    "bmi_val",
+    "bullying_val",
+    "csa_val",
+    "ipv_val",
+    "pm25_val",
+    "sdi",
+    "education_public_expenditure_gdp_percent",
+    "internet_users_percent_of_population",
+    "youth_unemployment_rate"
+  ],
+  "target": "target_daly_rate_log1p",
+  "raw_target": "target_daly_rate",
+  "id_columns": [
+    "location_id",
+    "location_name",
+    "year",
+    "age_id",
+    "age_name"
+  ],
+  "age_policy": "15-19岁 only"
+}
