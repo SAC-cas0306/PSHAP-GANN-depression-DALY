@@ -1,0 +1,12 @@
+{
+  "status": "trained",
+  "age_key": "15_19",
+  "outcome_key": "daly",
+  "model_path": "D:\\Desktop\\GBD\\work\\models\\best_15_19_daly_v2_model.pt",
+  "manifest_path": "D:\\Desktop\\GBD\\work\\models\\shap_manifest_15_19_daly_v2.json",
+  "prediction_path": "D:\\Desktop\\GBD\\work\\models\\predictions_15_19_daly_v2.csv",
+  "architecture_version": "socio_ecological_interaction_v2",
+  "n_parameters": 299812,
+  "next_step": "Run the SHAP explainer script with --model-tag v2 to generate group and feature attribution plots.",
+  "model_tag": "v2"
+}

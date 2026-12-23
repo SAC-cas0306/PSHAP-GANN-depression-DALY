@@ -1,0 +1,12 @@
+{
+  "status": "trained",
+  "age_key": "20_24",
+  "outcome_key": "daly",
+  "model_path": "D:\\Desktop\\GBD\\work\\models\\best_20_24_daly_v1_model.pt",
+  "manifest_path": "D:\\Desktop\\GBD\\work\\models\\shap_manifest_20_24_daly_v1.json",
+  "prediction_path": "D:\\Desktop\\GBD\\work\\models\\predictions_20_24_daly_v1.csv",
+  "architecture_version": "group_attention_v1",
+  "model_tag": "v1",
+  "n_parameters": 144003,
+  "next_step": "Run the SHAP explainer script with --model-tag v1 to generate group and feature attribution plots."
+}
