@@ -1,0 +1,58 @@
+{
+  "age_key": "15_19",
+  "age_id": 8,
+  "age_name": "15-19岁",
+  "outcome_key": "daly",
+  "target_col": "target_daly_rate_log1p",
+  "target_base_col": "target_daly_rate",
+  "feature_cols": [
+    "bmi_val",
+    "bullying_val",
+    "csa_val",
+    "ipv_val",
+    "pm25_val",
+    "sdi",
+    "education_public_expenditure_gdp_percent",
+    "internet_users_percent_of_population",
+    "youth_unemployment_rate"
+  ],
+  "structural_missing_cols": [],
+  "feature_groups": {
+    "individual_behavior": [
+      "bmi_val",
+      "bullying_val"
+    ],
+    "violence": [
+      "csa_val",
+      "ipv_val"
+    ],
+    "environment": [
+      "pm25_val"
+    ],
+    "socioeconomic": [
+      "sdi",
+      "education_public_expenditure_gdp_percent",
+      "internet_users_percent_of_population",
+      "youth_unemployment_rate"
+    ]
+  },
+  "feature_medians": {
+    "bmi_val": 15.68188133626245,
+    "bullying_val": 16.761542372222692,
+    "csa_val": 12.033937089495781,
+    "ipv_val": 4.16855012472374,
+    "pm25_val": 15.788564911165775,
+    "sdi": 0.6054726374999999,
+    "education_public_expenditure_gdp_percent": 4.24170994758606,
+    "internet_users_percent_of_population": 15.28125,
+    "youth_unemployment_rate": 15.4555
+  },
+  "id_columns": [
+    "location_id",
+    "location_name",
+    "year",
+    "age_id",
+    "age_name"
+  ],
+  "raw_target": "depression_val"
+}
