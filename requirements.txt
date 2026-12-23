@@ -1,0 +1,17 @@
+# Core pipeline
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+scipy>=1.10
+matplotlib>=3.7
+Pillow>=9.5
+torch>=2.0
+shap>=0.42
+
+# Required only for the optional Word response builder
+python-docx>=0.8.11
+
+# Optional classical benchmark backends used by run_model_selection_sensitivity.py
+statsmodels>=0.14
+lightgbm>=4.0
+xgboost>=2.0
