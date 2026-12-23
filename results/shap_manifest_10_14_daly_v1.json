@@ -1,0 +1,82 @@
+{
+  "feature_cols": [
+    "bmi_val",
+    "bullying_val",
+    "pm25_val",
+    "sdi",
+    "education_public_expenditure_gdp_percent",
+    "internet_users_percent_of_population",
+    "youth_unemployment_rate"
+  ],
+  "group_dims": {
+    "individual_behavior": 2,
+    "environment": 1,
+    "socioeconomic": 4
+  },
+  "feature_groups": {
+    "individual_behavior": [
+      "bmi_val",
+      "bullying_val"
+    ],
+    "environment": [
+      "pm25_val"
+    ],
+    "socioeconomic": [
+      "sdi",
+      "education_public_expenditure_gdp_percent",
+      "internet_users_percent_of_population",
+      "youth_unemployment_rate"
+    ]
+  },
+  "normalization": {
+    "mean": {
+      "bmi_val": 10.50023589905571,
+      "bullying_val": 18.51834602055479,
+      "pm25_val": 19.23119565676702,
+      "sdi": 0.5647140272759622,
+      "education_public_expenditure_gdp_percent": 4.293941166587802,
+      "internet_users_percent_of_population": 18.953205937455877,
+      "youth_unemployment_rate": 16.411208514887438
+    },
+    "std": {
+      "bmi_val": 5.739245073363813,
+      "bullying_val": 8.48069852537197,
+      "pm25_val": 14.940387351169162,
+      "sdi": 0.1897157858362183,
+      "education_public_expenditure_gdp_percent": 1.270345584043299,
+      "internet_users_percent_of_population": 22.296706851784876,
+      "youth_unemployment_rate": 6.967182406467881
+    }
+  },
+  "architecture_version": "group_attention_v1",
+  "note": "Use grouped SHAP to aggregate feature attributions within each socio-ecological block; the model also learns cross-block interaction representations.",
+  "model_path": "D:\\Desktop\\GBD\\work\\models\\best_10_14_daly_v1_model.pt",
+  "test_metrics": {
+    "rmse": 0.26298680901527405,
+    "mae": 0.22853493690490723,
+    "r2": 0.5877666149211624
+  },
+  "history_path": "D:\\Desktop\\GBD\\work\\models\\training_history_10_14_daly_v1.json",
+  "prediction_summary": {
+    "test_metrics": {
+      "rmse": 0.26298680901527405,
+      "mae": 0.22853493690490723,
+      "r2": 0.5877666149211624
+    },
+    "test_metrics_raw_scale": {
+      "rmse": 116.24295806884766,
+      "mae": 90.44324493408203,
+      "r2": 0.6474082112111391
+    },
+    "prediction_interval": {
+      "alpha": 0.1,
+      "standardized_conformal_q": 0.6568619012832642,
+      "absolute_conformal_q": 0.16398100554943085,
+      "coverage": 0.3272058823529412,
+      "mean_width_log_scale": 0.3337840735912323
+    },
+    "prediction_path": "D:\\Desktop\\GBD\\work\\models\\predictions_10_14_daly_v1.csv"
+  },
+  "model_tag": "v1",
+  "n_parameters": 127107
+}

@@ -1,0 +1,4 @@
+﻿age,spearman,original_top,noid_top,original_rank,noid_rank
+10_14,0.28571428571428575,bmi,sdi,bmi > education > pm25 > bullying > sdi > unemployment > internet,sdi > bmi > bullying > unemployment > education > pm25 > internet
+15_19,0.5333333333333333,bmi,sdi,bmi > csa > sdi > pm25 > ipv > unemployment > education > bullying > internet,sdi > csa > ipv > education > bmi > bullying > pm25 > internet > unemployment
+20_24,0.5833333333333334,csa,csa,csa > pm25 > ipv > sdi > bmi > education > internet > unemployment > bullying,csa > ipv > bmi > sdi > bullying > education > pm25 > unemployment > internet
