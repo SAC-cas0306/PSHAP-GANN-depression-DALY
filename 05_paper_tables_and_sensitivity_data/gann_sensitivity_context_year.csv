@@ -1,0 +1,2 @@
+﻿age_key,variant,split,context_mode,n_features,n_test,r2_log,rmse_log,mae_log,r2_raw,rmse_raw,mae_raw
+10_14,full,main,year,7,816,-0.3774932622909546,0.48073655366897583,0.3958010673522949,-0.16304552555084229,211.11976623535156,154.6764678955078

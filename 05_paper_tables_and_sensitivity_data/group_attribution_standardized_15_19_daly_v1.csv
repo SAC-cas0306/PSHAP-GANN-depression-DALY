@@ -1,0 +1,5 @@
+﻿group,group_size,sum_mean_abs_attribution,mean_abs_attribution_per_feature,joint_group_mean_abs_attribution,joint_group_mean_abs_per_feature,features
+environment,1,0.009750388667453027,0.009750388667453027,0.009750388667453027,0.009750388667453027,pm25_val
+individual_behavior,2,0.018301581684499888,0.009150790842249944,0.017482069844845613,0.008741034922422806,bmi_val;bullying_val
+socioeconomic,4,0.021214510826393782,0.0053036277065984455,0.015455231757368848,0.003863807939342212,sdi;education_public_expenditure_gdp_percent;internet_users_percent_of_population;youth_unemployment_rate
+violence,2,0.008049120195209883,0.004024560097604941,0.006468199624214267,0.0032340998121071335,csa_val;ipv_val
