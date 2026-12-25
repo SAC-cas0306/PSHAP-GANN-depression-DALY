@@ -12,7 +12,6 @@ This archive accompanies the revised manuscript and contains the public data fil
 - `06_code/` contains the original data-processing, model-training, and explanation pipeline.
 - `code/reviewer_reproduction/` contains the validation/test audit, unified 120-epoch exploratory re-estimation, country holdout, and Moran’s I scripts.
 - `results/` contains the archived reviewer-audit and sensitivity results used in the response letter.
-- `supplementary_materials/` contains the supplementary Word and PDF files.
 
 Start with `REPRODUCTION_CHECKLIST.md`. Data source identifiers and retrieval pages are in `DATA_SOURCES.md`.
 
